@@ -2,12 +2,14 @@ Architectural Goals
 
 * ~Deprecate self-hosted etcd~ (done)
 * ~Docker 1.12 to 17.09~ (done)
-* Network Policy is available. Include policies to enhance security. 
+* Network Policy is available. Include important policies out of the box (security).
 * Kubelet
   * The kubelet runs with rkt-fly and the gcr.io hyperkube. Transition to the kubelet executable.
-* New operating systems
-  * Ubuntu
+* Internal tooling and automation for faster Typhoon releases
+* Cloud provider integrations (storage)  
 * New platforms
   * QEMU/KVM, libvirt
-* Cloud provider integrations (storage)  
+* New operating systems
+  * Ubuntu
+
   
