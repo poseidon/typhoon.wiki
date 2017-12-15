@@ -1,4 +1,6 @@
-Architectural Goals
+Roadmap
+
+Major Items, high to low
 
 * ~Deprecate self-hosted etcd~ (done)
 * ~Docker 1.12 to 17.09~ (done)
@@ -11,5 +13,6 @@ Architectural Goals
   * QEMU/KVM, libvirt
 * New operating systems
   * Ubuntu
+* Experiment with alternative container runtimes
 
   
