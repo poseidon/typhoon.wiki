@@ -4,6 +4,7 @@
 
 * ~Deprecate self-hosted etcd~ (done)
 * ~Docker 1.12 to 17.09~ (done)
+* Calico 3.x series
 * Network Policy is available. Include important policies out of the box (security).
 * Kubelet
   * The kubelet runs with rkt-fly and the gcr.io hyperkube. Transition to the kubelet executable.
