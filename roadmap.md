@@ -5,17 +5,23 @@
 * ~Deprecate self-hosted etcd~ (done)
 * ~Docker 1.12 to 17.09~ (done)
 * Calico 3.x series
+* Container Linux Config customization via terraform-provider-ct v0.3.0
 * Network Policy is available. Include important policies out of the box (security).
-* Kubelet
-  * The kubelet runs with rkt-fly and the gcr.io hyperkube. Transition to the kubelet executable.
-* Investigate whether etcd-wrapper and rkt fly are still needed
 * Internal tooling and automation for faster Typhoon releases
+* Remove any reliance on rkt or rkt-fly
+  * Kubelet - runs with rkt-fly and the gcr.io hyperkube. Transition to the kubelet executable.
+  * etcd - investigate why etcd-wrapper is still using rkt-fly
+  * bootkube - running an ACI instead of a docker image (undesired dependency on quay)
 * kube-dns to CoreDNS
-* Cloud provider integrations (storage)  
+* Cloud provider integrations
+  * Mitigate security flaws present in usages of cloud-provider integrations
+  * Enable persistent storage
+  * Service type LoadBalancer is an anti-pattern. Non-goal.
 * New platforms
   * QEMU/KVM, libvirt
+* Experiment with alternative container runtimes
 * New operating systems
   * Ubuntu
-* Experiment with alternative container runtimes
+
 
   
