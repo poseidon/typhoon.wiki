@@ -2,7 +2,7 @@
 
 ### Major Items, high to low
 
-* ~Deprecate self-hosted etcd~ (done)
+[x] ~Deprecate self-hosted etcd~ (done)
 * ~Docker 1.12 to 17.09~ (done)
 * Calico 3.x series
 * Container Linux Config customization via terraform-provider-ct v0.3.0
