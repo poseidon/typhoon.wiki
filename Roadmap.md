@@ -1,8 +1,10 @@
 # Roadmap
 
-### Major Items, high to low
+### Major Developments
 
-[x] ~Deprecate self-hosted etcd~ (done)
+Priority Order
+
+* ~Deprecate self-hosted etcd~ (done)
 * ~Docker 1.12 to 17.09~ (done)
 * Calico 3.x series
 * Container Linux Config customization via terraform-provider-ct v0.3.0
