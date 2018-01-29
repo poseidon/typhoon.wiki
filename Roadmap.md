@@ -6,7 +6,7 @@ Priority Order
 
 * ~Deprecate self-hosted etcd~ (done)
 * ~Docker 1.12 to 17.09~ (done)
-* Calico 3.x series
+* ~Calico 3.x series~ (done)
 * Container Linux Config customization via terraform-provider-ct v0.3.0
 * Network Policy is available. Include important policies out of the box (security).
 * Internal tooling and automation for faster Typhoon releases 
