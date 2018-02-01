@@ -25,7 +25,6 @@ Priority Order
   * QEMU/KVM, libvirt
 * Experiment with alternative container runtimes
   * CRI-O
-* New operating systems
-  * Ubuntu
+
 
   
