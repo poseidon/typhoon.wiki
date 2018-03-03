@@ -25,6 +25,7 @@ Priority Order
   * QEMU/KVM, libvirt
 * Experiment with alternative container runtimes
   * CRI-O
+* Worker pools on Digital Ocean (maybe)
 
 
   
