@@ -8,7 +8,7 @@ Priority Order
 * ~Docker 1.12 to 17.09~ (done)
 * ~Calico 3.x series~ (done)
 * Container Linux Config customization via terraform-provider-ct v0.2.1
-* Network Policy is available. Include important policies out of the box (security).
+* Network Policy is available already. Include important policies out of the box (security).
 * Internal tooling and automation for faster Typhoon releases 
 * Plumb etcd scraping into addon/prometheus
 * Remove any reliance on rkt or rkt-fly
