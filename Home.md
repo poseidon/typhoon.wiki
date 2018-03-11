@@ -1,1 +1,1 @@
-Welcome to the typhoon wiki!
+Welcome to the Typhoon wiki!
