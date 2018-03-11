@@ -20,11 +20,13 @@ Priority Order
   * Mitigate security flaws present in usages of cloud-provider integrations
   * Enable persistent storage
   * Service type LoadBalancer is an anti-pattern. Non-goal.
-* Scale testing platform (donated datacenter compute)
-* New platforms
-  * QEMU/KVM, libvirt
+* Scale testing platform
+* New Operating Systems
+  * fedora-cloud
 * Experiment with alternative container runtimes
   * CRI-O
+* New platforms
+  * QEMU/KVM, libvirt
 * Worker pools on Digital Ocean (maybe)
 
 
