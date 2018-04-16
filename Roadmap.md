@@ -14,20 +14,18 @@ Priority Order
   * bootkube - runs an ACI instead of a docker image
 * kube-dns to CoreDNS
 * Network Policy is available already. Include important policies out of the box (security).
-* Scale testing platform
 * New Operating Systems
-* Experiment with alternative container runtimes
+* Alternative container runtimes
   * CRI-O
 * Provide a compelling story for storage
   * ~Allow users to explore flexvolume plugins on their own~ (done)
   * Explore CCM
   * Explore CSI
   * We still intentionally do not add cloud-provider integrations. They were built into core (later regretted), poorly implemented, require an unsavory level of security access, and enable anti-patterns (service type `LoadBalancer`)
+* Scale testing platform
 * Remove reliance on rkt-fly (wait and see, this may not be worth it 04/15)
   * Kubelet - runs with rkt-fly and the gcr.io hyperkube
   * etcd - ~investigate why etcd-wrapper is still using rkt-fly~ rkt-fly is needed for signal propagation
-* New platforms
-  * QEMU/KVM, libvirt
 * Worker pools on Digital Ocean (maybe)
 
 
