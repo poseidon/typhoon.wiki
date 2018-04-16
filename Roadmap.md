@@ -9,7 +9,7 @@ Priority Order
 * ~Calico 3.x series~ (done)
 * ~Container Linux Config customization via terraform-provider-ct v0.2.1~ (done, except bare-metal)
 * Internal tooling and automation for faster Typhoon releases
-* ~Scrape etcd to enable Prometheus alerts and Grafana dashboard~
+* ~Scrape etcd to enable Prometheus alerts and Grafana dashboard~ (done)
 * Remove reliance on rkt
   * bootkube - runs an ACI instead of a docker image
 * kube-dns to CoreDNS
