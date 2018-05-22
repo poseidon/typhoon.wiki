@@ -13,8 +13,11 @@ Priority Order
 * Remove reliance on rkt
   * bootkube - runs an ACI instead of a docker image
 * kube-dns to CoreDNS
+* heapster to metrics server
 * Network Policy is available already. Include important policies out of the box (security).
-* New Operating Systems
+* ~New Operating Systems~
+  * ~Fedora Atomic~
+  * Flatcar Linux (~AWS~, ~bare-metal~, Google Cloud, DigitalOcean)
 * Alternative container runtimes
   * CRI-O
 * Provide a compelling story for storage
