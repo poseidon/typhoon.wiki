@@ -12,7 +12,7 @@ Priority Order
 * ~Scrape etcd to enable Prometheus alerts and Grafana dashboard~ (done)
 * Remove reliance on rkt
   * bootkube - runs an ACI instead of a docker image
-* ~kube-dns to CoreDNS~
+* ~kube-dns to CoreDNS~ (done, v1.11.0)
 * heapster to metrics server
 * Network Policy is available already. Include important policies out of the box (security).
 * ~New Operating Systems~
