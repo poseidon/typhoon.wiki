@@ -15,6 +15,7 @@ Inconsistencies or known issues on platforms that Typhoon cannot yet directly ad
 * To SSH to workers, you must agent-forward SSH to a controller and then to the worker's private IP.
 * Azure scale set instances use a (rather bothersome) multiple disk setup. We choose not to add a managed `/dev/sdc` data disk to workers. `disk_size` only affects controllers.
 * Additional worker pools must use the same region as the cluster (advanced).
+* Azure clusters use availability sets and fault domains, but modern notions of zones within regions are still being introduced. Azure clusters are not multi-zonal like AWS and GCP clusters.
 * Azure blocks outbound ICMP
 
 ### UX
