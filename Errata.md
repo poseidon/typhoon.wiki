@@ -17,6 +17,7 @@ Inconsistencies or known issues on platforms that Typhoon cannot yet directly ad
 * Additional worker pools must use the same region as the cluster (advanced).
 * Azure clusters use availability sets and fault domains, but modern notions of zones within regions are still being introduced. Azure clusters are not multi-zonal like AWS and GCP clusters.
 * Azure blocks outbound ICMP
+* Azure node to node networking bandwidth is not up to par with AWS and GCP. It's possible to choose certain machine types with adequate networking.
 
 ### UX
 
