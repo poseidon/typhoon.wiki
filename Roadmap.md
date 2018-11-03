@@ -18,17 +18,15 @@ Priority Order
 * ~New Operating Systems~
   * ~Fedora Atomic~
   * Flatcar Linux (~AWS~, ~bare-metal~, Google Cloud, DigitalOcean)
-* Alternative container runtimes
-  * CRI-O
 * Provide a compelling story for storage
   * ~Allow users to explore flexvolume plugins on their own~ (done)
-  * Explore CCM
   * Explore CSI
+  * Explore CCM (low priority)
   * We still intentionally do not add cloud-provider integrations. They were built into core (later regretted), poorly implemented, require an unsavory level of security access, and enable anti-patterns (service type `LoadBalancer`)
 * Scale testing platform
-* Remove reliance on rkt-fly (wait and see, this may not be worth it 04/15)
-  * Kubelet - runs with rkt-fly and the gcr.io hyperkube
-  * etcd - ~investigate why etcd-wrapper is still using rkt-fly~ rkt-fly is needed for signal propagation
+* ~Remove reliance on rkt-fly~ (wait and see, this may not be worth it 04/2018, won't do 11/2018)
+  * ~Kubelet - runs with rkt-fly and the gcr.io hyperkube~
+  * ~etcd - ~investigate why etcd-wrapper is still using rkt-fly~ rkt-fly is needed for signal propagation~
 * Worker pools on Digital Ocean (maybe)
 
 
