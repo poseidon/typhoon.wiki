@@ -28,6 +28,8 @@ Priority Order
   * ~Kubelet - runs with rkt-fly and the gcr.io hyperkube~
   * ~etcd - ~investigate why etcd-wrapper is still using rkt-fly~ rkt-fly is needed for signal propagation~
 * Worker pools on Digital Ocean (maybe)
+* Alternative container runtimes
+  * Block well-supported under CoreOS Fedora
 
 
   
