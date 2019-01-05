@@ -34,6 +34,7 @@ None
 
 ## DigitalOcean
 
+* Creating a cluster requires re-running `terraform apply`. The DigitalOcean API often reports `Error creating firewall: POST https://api.digitalocean.com/v2/firewalls: 500 Server was unable to give you a response` the first time.
 * Calico and Network Policy are not available on DigitalOcean. DigitalOcean [does not allow](https://github.com/poseidon/typhoon/issues/11) IP tunneling protocol firewall rules.
 
 ## Google Cloud
