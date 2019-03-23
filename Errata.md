@@ -19,7 +19,8 @@ Inconsistencies or known issues on platforms that Typhoon cannot yet directly ad
 * Azure blocks outbound ICMP
 * Azure node to node networking bandwidth is not up to par with AWS and GCP. It's possible to choose certain machine types with adequate networking.
 * Azure Low Priority instances provide no grace period for shutdown cleanup and node deletion. NotReady nodes will accumulate. With many NotReady nodes, Kubernetes safety mechanisms will prevent eviction from NotReady nodes. Requires an admin to cleanup NotReady nodes.
-* IPv6 addresses aren't available at the Standard SDK level 
+* IPv6 addresses aren't available at the Standard SDK level
+* Multi-zone regions are still in preview. Typhoon clusters are regional on other providers, but still zonal on Azure
 
 ### UX
 
