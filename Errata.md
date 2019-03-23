@@ -20,7 +20,6 @@ Inconsistencies or known issues on platforms that Typhoon cannot yet directly ad
 * Azure Low Priority instances provide no grace period for shutdown cleanup and node deletion. NotReady nodes will accumulate. With many NotReady nodes, Kubernetes safety mechanisms will prevent eviction from NotReady nodes. Requires an admin to cleanup NotReady nodes.
 * Worker nodes that are evicted do not always delete themselves from the Kubernetes cluster as they should due to a [race](https://github.com/rkt/rkt/issues/3838) in rkt. Sometimes, manual `kubectl delete NODE` is needed.
 * IPv6 addresses aren't available at the Standard SDK level
-* Multi-zone regions are still in preview. Typhoon clusters are regional on other providers, but still zonal on Azure
 
 ### UX
 
