@@ -5,6 +5,7 @@ Inconsistencies or known issues on platforms that Typhoon cannot yet directly ad
 ## AWS
 
 * Switching from spot workers to on-demand workers in-place is [not possible](https://github.com/terraform-providers/terraform-provider-aws/issues/4320)
+* Network Load Balancers don't support `dualstack`
 
 ## Azure
 
@@ -17,7 +18,8 @@ Inconsistencies or known issues on platforms that Typhoon cannot yet directly ad
 * Azure clusters use availability sets and fault domains, but modern notions of zones within regions are still being introduced. Azure clusters are not multi-zonal like AWS and GCP clusters.
 * Azure blocks outbound ICMP
 * Azure node to node networking bandwidth is not up to par with AWS and GCP. It's possible to choose certain machine types with adequate networking.
-* Azure Low Priority instances provide no grace period for shutdown cleanup and node deletion. NotReady nodes will accumulate. With many NotReady nodes, Kubernetes safety mechanisms will prevent eviction from NotReady nodes. Requires an admin to cleanup NotReady nodes. 
+* Azure Low Priority instances provide no grace period for shutdown cleanup and node deletion. NotReady nodes will accumulate. With many NotReady nodes, Kubernetes safety mechanisms will prevent eviction from NotReady nodes. Requires an admin to cleanup NotReady nodes.
+* IPv6 addresses aren't available at the Standard SDK level 
 
 ### UX
 
