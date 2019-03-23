@@ -17,6 +17,7 @@ Inconsistencies or known issues on platforms that Typhoon cannot yet directly ad
 * Azure clusters use availability sets and fault domains, but modern notions of zones within regions are still being introduced. Azure clusters are not multi-zonal like AWS and GCP clusters.
 * Azure blocks outbound ICMP
 * Azure node to node networking bandwidth is not up to par with AWS and GCP. It's possible to choose certain machine types with adequate networking.
+* Azure Low Priority instances provide no grace period for shutdown cleanup and node deletion. NotReady nodes will accumulate. With many NotReady nodes, Kubernetes safety mechanisms will prevent eviction from NotReady nodes. Requires an admin to cleanup NotReady nodes. 
 
 ### UX
 
@@ -36,11 +37,12 @@ None
 
 * Creating a cluster requires re-running `terraform apply`. The DigitalOcean API often reports `Error creating firewall: POST https://api.digitalocean.com/v2/firewalls: 500 Server was unable to give you a response` the first time.
 * Calico and Network Policy are not available on DigitalOcean. DigitalOcean [does not allow](https://github.com/poseidon/typhoon/issues/11) IP tunneling protocol firewall rules.
+* etcd disk fsync latency is above normal thresholds (except with quite large droplets). Benchmarks show DigitalOcean does use SSDs, but there may be ineffective I/O throughput isolation between tenants and lots of jitter. No other platform has these problems, even bare-metal with spinning disks is more consistent/preferred.
 
 ## Google Cloud
 
 * kube-apiserver uses 443 instead of 6443. Google Cloud [TCP Proxy](https://cloud.google.com/load-balancing/docs/tcp/) load balancers don't allow port 6443 and TCP/UDP load balancers (legacy, regional) would be a [non-starter](https://issuetracker.google.com/issues/67366622) for multi-master.
-* `kubectl` commands `logs`, `exec`, and `port-forward` disconnect after 60 seconds. TCP proxy load balancers 
+* `kubectl` commands `logs`, `exec`, and `port-forward` disconnect after 300 seconds. 
 
 ### Terraform
 
