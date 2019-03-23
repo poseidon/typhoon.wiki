@@ -25,7 +25,6 @@ Inconsistencies or known issues on platforms that Typhoon cannot yet directly ad
 
 * Azure load balancer UI doesn't show which instances in a backend pool are passing or failing health checks.
 * Azure scale set UI doesn't show adequate details about instances (e.g. private IP, health, disks)
-* Azure credentials expire often, requiring re-running `az login` or touching active directory.
 
 ### Terraform
 
