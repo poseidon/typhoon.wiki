@@ -4,7 +4,6 @@ Inconsistencies or known issues on platforms that Typhoon cannot yet directly ad
 
 ## AWS
 
-* Switching from spot workers to on-demand workers in-place is [not possible](https://github.com/terraform-providers/terraform-provider-aws/issues/4320)
 * Network Load Balancers don't support `dualstack`
 
 ## Azure
