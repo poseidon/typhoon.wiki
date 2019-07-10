@@ -21,7 +21,7 @@ Priority Order
 * Provide a compelling story for storage
   * ~Allow users to explore flexvolume plugins on their own~ (done)
   * Explore CSI
-  * Explore CCM (low priority)
+    * DigitalOcean CSI provider works ok
   * We still intentionally do not add cloud-provider integrations. They were built into core (later regretted), poorly implemented, require an unsavory level of security access, and enable anti-patterns (service type `LoadBalancer`)
 * Scale testing platform
 * ~Remove reliance on rkt-fly~ (wait and see, this may not be worth it 04/2018, won't do 11/2018)
