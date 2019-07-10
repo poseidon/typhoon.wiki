@@ -13,7 +13,7 @@ Priority Order
 * Remove reliance on rkt
   * bootkube - runs an ACI instead of a docker image
 * ~kube-dns to CoreDNS~ (done, v1.11.0)
-* heapster to metrics server
+* ~heapster to metrics server (aggregation can be turned on with an option to allow metrics-server)~
 * Network Policy is available already. Include important policies out of the box (security).
 * ~New Operating Systems~
   * ~Fedora Atomic~
