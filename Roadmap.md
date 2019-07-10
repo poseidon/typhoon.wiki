@@ -7,14 +7,17 @@ Priority Order
 * ~Deprecate self-hosted etcd~ (done)
 * ~Docker 1.12 to 17.09~ (done)
 * ~Calico 3.x series~ (done)
-* ~Container Linux Config customization via terraform-provider-ct v0.2.1~ (done, except bare-metal)
+* ~Calico available on every platform~ (done)
+* ~Container Linux Config customization via terraform-provider-ct v0.2.1~ (done)
 * Internal tooling and automation for faster Typhoon releases
 * ~Scrape etcd to enable Prometheus alerts and Grafana dashboard~ (done)
+* ~Terraform v0.12 migration~ (done)
 * Remove reliance on rkt
   * bootkube - runs an ACI instead of a docker image
 * ~kube-dns to CoreDNS~ (done, v1.11.0)
 * ~heapster to metrics server (aggregation can be turned on with an option to allow metrics-server)~
-* Network Policy is available already. Include important policies out of the box (security).
+* Network Policy is available already
+  * Include important policies out of the box? (maybe, perhaps users should do this, don't wanna impose)
 * ~New Operating Systems~
   * ~Fedora Atomic~
   * Flatcar Linux (~AWS~, ~bare-metal~, Google Cloud, DigitalOcean)
