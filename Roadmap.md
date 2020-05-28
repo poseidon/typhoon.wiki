@@ -21,11 +21,12 @@ Priority Order
 * ~New Operating Systems~
   * ~Fedora CoreOS~ (done)
   * ~Flatcar Linux~ (done)
-* Provide a compelling story for storage
+* Storage
   * ~Allow users to explore flexvolume plugins on their own~ (done)
   * ~AWS EBS CSI provider~ (works)
   * ~GCP GPD CSI provider~ (works)
   * ~DigitalOcean CSI provider~ (works)
+  * Consider writing guides. Downside is that this effectively means maintaining examples publicly and folks will inevitably ask for support which is undesired. In any case, CSI works.
   * We intentionally do not add cloud-provider integrations. They were built into core (later regretted), poorly implemented, require an unsavory level of security access, and enable anti-patterns (service type `LoadBalancer`). Nearly everything they're used for can be solved in better ways.
 * Scale testing platform
 * ~Remove reliance on rkt-fly~ (wait and see, this may not be worth it 04/2018, won't do 11/2018)
