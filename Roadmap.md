@@ -19,8 +19,8 @@ Priority Order
 * Network Policy is available already
   * Include important policies out of the box? (maybe, perhaps users should do this, don't wanna impose)
 * ~New Operating Systems~
-  * Fedora CoreOS
-  * Flatcar Linux (~AWS~, ~bare-metal~, Google Cloud, DigitalOcean)
+  * ~Fedora CoreOS~ (done)
+  * ~Flatcar Linux~ (done)
 * Provide a compelling story for storage
   * ~Allow users to explore flexvolume plugins on their own~ (done)
   * ~AWS EBS CSI provider~ (works)
